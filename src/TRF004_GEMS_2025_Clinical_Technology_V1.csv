@@ -1,0 +1,145 @@
+TARIFF CODE,TARIFF DESCRIPTION
+,"In calculating the GEMS Tariff, the following rounding method is used: Values  R10 and below rounded to the nearest cent, R10+ rounded to the nearest 10cent. Modifier values are rounded to the nearest cent. When new item prices are calculated, e.g. when applying a modifier, the same rounding scheme should be followed.
+ALL GEMS TARIFFS ARE VAT INCLUSIVE."
+GENERAL RULES,
+001,"It is recommended that, when such benefits are granted, drugs, consumables and disposable items used during a procedure or issued to a patient on discharge will only be reimbursed by a medical scheme if the appropriate code is supplied on the account."
+MODIFIERS,
+0001,Fee prorated according to number of treatment days;. fee = ([number of treatment days] / 30) X (item fee)
+ITEMS,
+,SURGICAL SUPPORT
+010,Ablations
+011,Preparation of extra-corporeal equipment for surgical procedures.
+012,Operation of heart laser during myocardial revascularisation
+013,Continued operation of extra-corporeal equipment during surgery for a time in excess of one hour in 30 minute increments or part thereof provided that such part comprises 50% or more of the time
+014,Radiofrequency Catheter Ablations
+,Not to be charged with item 012
+015,"Preparation and operation of pre-operative, intra-operative or post operative physiological monitoring per patient, per admission"
+,May only submit once in theatre and once in catheterisation laboratory
+017,Standby with extra-corporeal equipment for surgery within hospital
+,Cannot be used with 011
+019,Standby within the hospital for coronary angioplasty.
+021,"Preparation and operation of intra-aortic balloon pump in theatre, intensive care unit and catheterisation laboratory."
+TARIFF CODE,TARIFF DESCRIPTION
+085,"Each additional 30 minutes or part thereof, provided that such part comprises 50% or more of the time."
+023,"Global fee for preparation and operation and removal of cardio assist device (LVAD, RVAD, BVAD) in theatre and intensive care unit."
+027,Preparation and operation of a pre- and post-operative blood salvage device.
+029,Preparation and operation of an autotransfusion cell washing system.
+031,"Determination and monitoring of haemodynamic/pulmonary parameters, metabolism, arterial/venous pressure flow studies in high care/ICU (per patient per multiple procedures per day)"
+033,"Assistance with bronchoscopy procedures, placement of arterial/venous catheters, ultrasound examinations or photography."
+034,Lymph compression treatment.
+116,Preparation and operation of an artificial heart (Berlin-Heart)
+118,"Daily monitoring of artificial heart, per hour"
+157,Standby with extra corporeal equipment (maximum 4 hours) (per event).
+,PULMONOLOGY
+,"Items 035 to 061 apply only to outpatient department and normal wards - Not high care or intensive care, except item 050 which applies to intensive care only."
+035,Nebulization (per one procedure).
+037,Measurement of Lung volumes and capacities by means of closed circuit (He) or (N2) washout or body plethysmography.
+039,Flow-volume determinations.
+041,Flow-volume (Pre-post B-D).
+043,Airways resistance and conductance measurements using plethysmograph or similar apparatus.
+045,Gas distribution measurements.
+047,Diffusion determinations.
+049,Exercise testing (EIA).
+050,ECMO change-out and re-establishment.
+051,"Exercise testing with recording of : VT, VO2, HR, RR, ECG and Oximetry"
+053,Allergy tests.
+TARIFF CODE,TARIFF DESCRIPTION
+055,If RAST included add (per allergen).
+057,Bronchial provocation testing.
+059,Compliance measurements.
+061,Maximum inspiratory (MIP) and/or expiratory (MEP) pressures and/or Vital Capacity and/or PEFR.
+,CARDIOLOGY
+062,Assist in preparations and operations of Rotablator Procedures
+063,Cardiac catheterisation for the first hour.
+065,Each additional 30 minutes or part thereof provided that such part comprises 50% or more of the time
+064,Intravascular Ultrasound (IVUS)
+,"This fee can only be charged once, irrespective of how many times this procedure is repeated. The technologist cannot charge for this procedure if a representative of a company or any other person is operating the IVUS machine"
+068,Each additional 30 minutes or part thereof provided that such part comprises 50% or more of the time.
+066,Cardiac Cath Right Heart Studies
+067,Cardiac Electro physiology and related procedures for first FOUR hours.
+069,Temporary and single Pacemaker procedures.
+070,Permanent and dual Pacemaker procedures or implantation and testing of ICD devices.
+,Not to be charged in conjunction with items 063 or 065
+071,Each additional 30 minutes or part thereof provided that such part comprises 50% or more of the time.
+072,Multisite Pacing (Bi-ventricular pacing)
+073,Dilatation procedures and stents.
+074,Wavemap - Measurement of Fractional Flow Reserve to assess the functional severity of coronary artery stenoses
+075,Pacemaker checking and/or reprogramming.
+077,24 Hour Holter ambulatory monitoring.
+079,Cardiac exercise stress testing.
+TARIFF CODE,TARIFF DESCRIPTION
+081,Recording of twelve lead ECG.
+087,M Mode echocardiogram.
+089,2D echocardiogram.
+091,Doppler flow.
+093,Colour imaging.
+095,ECG signal averaging (Hi-Res).
+097,Ambulatory blood pressure monitoring.
+099,Vector cardiogram.
+111,Transoesophageal echocardiogram.
+,NEUROLOGY
+,"Preparation, recording and analyses/technical report of:"
+178,"Short latency brainstem auditory evoked potentials, neurological examination, bilateral"
+179,"Auditory evoked potentials, full audiological examination, bilateral"
+180,"Pattern-reversal visual evoked potentials: full evaluation of visual pathways, unilateral"
+181,"Somatosensory evoked potentials, unilateral, upper limb"
+182,"Somatosensory evoked potentials, unilateral, lower limb"
+115,"Additional 2 nerves (used as adjunct with nerve conduction studies, including F-waves, H-reflexes or additional nerves required for diagnosis)"
+117,Electroretinography (ERG) - unilateral or Electro-oculography (EOG)
+183,Electronystagmography for spontaneous and positional nystagmus (3253)
+184,Caloric test done with electronystagmography (3255)
+119,Sleep EEG.
+185,Overnight polysomnography
+186,Obstructive sleep apnea screening
+TARIFF CODE,TARIFF DESCRIPTION
+187,"Long term EEG monitoring with a minimum of 8 hours (but less than 16 hours) recording time, including preparation (collodion adhesive technique with at least 21 electrodes) and interpretation"
+188,"Long term EEG monitoring with 16 to 24 hours recording time, including preparation (collodion adhesive technique with at least 21 electrodes) and interpretation"
+125,Multiple sleep latency test (MSLT)
+127,Overnight CPAP titration.
+132,Mobile EEG setup in ICU (to be added to Item 133 if appropriate)
+133,EEG with special activation.
+135,"Electromyography : Needle examination per muscle/conduction velocity (motor/sensory) each, to a maximum of 5."
+137,Intra-operative evoked potentials for the 1st hour
+139,Each additional hour or part thereof provided that such part comprises 50% or more of the time.
+141,Intra-operative EEG (carotid endarterectomy).
+143,Transcranial or Carotid Doppler (bilateral).
+,DIALYSIS
+145,"Preparation of extra-corporeal equipment: Haemoperfusion (HP), Haemofiltration (HF), Haemoconcentration (HC), Continuous renal replacement therapy (CRRT), Aphaeresis, Auto transfusion and cell recovery (AT)."
+146,Chronic haemodialysis (acetate dialysate)
+148,Chronic haemodialysis (bicarbonate dialysate)
+,"In the case of items 146 and 148, routine outpatient dialysis includes dialyser, bloodlines, acetate dialysate, priming set, sodium heparin anticoagulant, saline infusion, dressing pack, fistula needles/catheter dressing, syringes and needles, cleaning materials, equipment set-up, up to 5 hours treatment time, equipment rental"
+147,"Peritoneal dialysis, per day"
+TARIFF CODE,TARIFF DESCRIPTION
+,"The global fees for Continuous Ambulatory Peritoneal Dialysis (CAPD) (Item 176) and Automated Peritoneal Dialysis (APD) (Item 177) include: consumables; cost of machine and machine disposables; professional fee; initial training; in-centre follow-up visits; and home visits.  However, they exclude Tenckhoff catheter and insertion thereof; and disposables required for a transfer set change (usually 6 monthly).
+These fees are chargeable for each 30 day cycle in which CAPD or APD is provided.  If CAPD or APD is provided for less than a 30 days in any one cycle (for example due to complications or death of the patient):
+a)    if the period of treatment is 26 days or more in that cycle, the full fee applies;
+b)    if the period of treatment is up to 25 days in that cycle, the fee should be prorated according to number of actual treatment days.  Modifier 0001 should be quoted, and number of treatment days specified."
+176,"Global fee for Continuous Ambulatory Peritoneal Dialysis (CAPD), per 30 day period."
+177,"Global fee for Automated Peritoneal Dialysis (APD), per 30 day period."
+149,"Treatment procedure per 1 hour (excluding acute haemodialysis, chronic haemodialysis and CRRT)"
+150,Acute haemodialysis
+,"Emergency dialysis treatment in hospital; includes dialyser, bloodlines, acetate/bicarbonate dialysate, priming set, equipment set-up, up to 5 hours treatment time, equipment rental"
+151,Treatment procedures for CRRT up to 6 hours or part thereof provided that such part comprises 50% or more of the time
+152,Treatment procedure for CRRT up to 12 hours or part thereof provided that such part comprises more than 6 hours of the time
+154,Treatment procedure for CRRT up to 18 hours or part thereof provided that such part comprises more than 12 hours of the time
+156,Treatment procedure for CRRT up to 24 hours or part thereof provided that such part comprises more than 18 hours of the time
+153,"Patient training in centre for dialysis, CPAP training and problem-solving, home ventilators and nebulisers, per 30 minutes (to maximum of 24 hours)"
+155,"Patient training or follow-up at patient's home, for dialysis, home ventilators and nebulisers, per 30 minutes (to maximum of 24 hours)."
+,"REPRODUCTIVE HEALTH
+As schemes will not necessarily grant benefits in respect of some items below, they fall into the ”By arrangement with the scheme” category"
+159,Post Vasectomy semen analysis.
+161,Complete semen analysis.
+TARIFF CODE,TARIFF DESCRIPTION
+163,Semen wash for A I.
+165,"IVF, GIFT, PROST with semen and serum preparation including ovum and embryo handling and transfer"
+,"Cannot be used with items 161, 163, 167 and 169"
+167,Ovum and embryo freezing.
+169,Semen freezing.
+,MISCELLANEOUS
+171,Travelling per km in excess of 16km (in own car).
+173,Equipment hire (by arrangement with Scheme).
+175,Medication / Material
+,"The amount charged in respect of medicines and scheduled substances shall not exceed the limits prescribed in the Regulations Relating to a Transparent Pricing System for Medicines and Scheduled Substances, dated 30 April 2004, made in terms of the Medicines and Related Substances Act, 1965 (Act No 101 of 1965).
+In relation to all other materials, items are to be charged (exclusive of VAT) at net acquisition price plus -
+* 26% of the net acquisition price where the net acquisition price of that material is less than one hundred rands; and
+* a maximum of twenty six rands where the net acquisition price of that material is greater than or equal to one hundred rands."

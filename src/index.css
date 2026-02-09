@@ -1,470 +1,68 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-:root {
-  --primary-blue: #0066cc;
-  --primary-green: #7cc242;
-  --dark-bg: #002b5c;
-  --light-bg: #f5f7fa;
-  --border: #e0e4e8;
-  --text-dark: #1a2332;
-  --text-light: #64748b;
-  --error: #dc2626;
-  --success: #16a34a;
-  --warning: #f59e0b;
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
-  background: var(--light-bg);
-  color: var(--text-dark);
-  line-height: 1.6;
-}
-
-/* Login Page */
-.login-container {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
   min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, var(--dark-bg) 0%, var(--primary-blue) 100%);
-  padding: 20px;
 }
 
-.login-card {
-  background: white;
-  padding: 40px;
-  border-radius: 12px;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-  width: 100%;
-  max-width: 420px;
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
 }
 
-.logo-container {
-  text-align: center;
-  margin-bottom: 32px;
-}
-
-.logo-container h1 {
-  font-size: 32px;
-  color: var(--primary-blue);
-  font-weight: 700;
-}
-
-.logo-container h1 span {
-  color: var(--primary-green);
-}
-
-.logo-container p {
-  color: var(--text-light);
-  font-size: 14px;
-  margin-top: 4px;
-}
-
-/* Dashboard */
-.dashboard {
-  min-height: 100vh;
-  background: var(--light-bg);
-}
-
-.dashboard-header {
-  background: white;
-  padding: 20px 40px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.dashboard-header h1 {
-  font-size: 24px;
-  color: var(--primary-blue);
-}
-
-.dashboard-header h1 span {
-  color: var(--primary-green);
-}
-
-.admin-badge {
-  background: var(--error);
-  color: white;
-  padding: 4px 12px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: 600;
-  margin-left: 12px;
-}
-
-.user-info {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.user-info span {
-  color: var(--text-light);
-  font-size: 14px;
-}
-
-/* Tabs */
-.tabs {
-  background: white;
-  padding: 0 40px;
-  border-bottom: 2px solid var(--border);
-  display: flex;
-  gap: 8px;
-}
-
-.tabs button {
-  padding: 16px 24px;
-  background: none;
-  border: none;
-  border-bottom: 3px solid transparent;
-  color: var(--text-light);
-  font-size: 15px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.2s;
-  margin-bottom: -2px;
-}
-
-.tabs button:hover {
-  color: var(--primary-blue);
-}
-
-.tabs button.active {
-  color: var(--primary-blue);
-  border-bottom-color: var(--primary-blue);
-}
-
-/* Content Areas */
-.tab-content {
-  padding: 40px;
-  max-width: 1400px;
-  margin: 0 auto;
-}
-
-.admin-content {
-  padding: 40px;
-  max-width: 1600px;
-  margin: 0 auto;
-}
-
-.patients-section,
-.billing-section {
-  display: grid;
-  gap: 24px;
-}
-
-@media (min-width: 1200px) {
-  .patients-section {
-    grid-template-columns: 400px 1fr;
-  }
-  .billing-section {
-    grid-template-columns: 450px 1fr;
-  }
-}
-
-.section-card {
-  background: white;
-  padding: 32px;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-}
-
-.section-card h2 {
-  font-size: 20px;
-  color: var(--text-dark);
-  margin-bottom: 24px;
-  font-weight: 600;
-}
-
-/* Forms */
-.form {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.form-group label {
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--text-dark);
-}
-
-.form-group input,
-.form-group select,
-.form-group textarea {
-  padding: 12px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  font-size: 14px;
-  font-family: inherit;
-  transition: border-color 0.2s;
-}
-
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-  outline: none;
-  border-color: var(--primary-blue);
-}
-
-.form-group input:disabled,
-.form-group select:disabled,
-.form-group textarea:disabled {
-  background: var(--light-bg);
-  cursor: not-allowed;
-}
-
-textarea {
-  resize: vertical;
-}
-
-/* Buttons */
 button {
-  padding: 12px 24px;
-  border: none;
   border-radius: 8px;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
   font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
 }
 
-button:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
-
-button[type="submit"],
-.btn-primary {
-  background: var(--primary-blue);
-  color: white;
-}
-
-button[type="submit"]:hover:not(:disabled),
-.btn-primary:hover:not(:disabled) {
-  background: #0052a3;
-}
-
-.btn-secondary {
-  background: var(--light-bg);
-  color: var(--text-dark);
-}
-
-.btn-secondary:hover {
-  background: var(--border);
-}
-
-.btn-small {
-  padding: 8px 16px;
-  font-size: 13px;
-}
-
-.btn-submit {
-  background: var(--primary-green);
-  color: white;
-}
-
-.btn-submit:hover {
-  background: #6ba838;
-}
-
-.btn-capture {
-  background: var(--primary-blue);
-  color: white;
-}
-
-.btn-capture:hover {
-  background: #0052a3;
-}
-
-.btn-allocate {
-  background: var(--warning);
-  color: white;
-}
-
-.btn-allocate:hover {
-  background: #d97706;
-}
-
-.btn-complete {
-  background: var(--success);
-  color: white;
-}
-
-.btn-complete:hover {
-  background: #15803d;
-}
-
-/* Messages */
-.error {
-  padding: 12px;
-  background: #fef2f2;
-  color: var(--error);
-  border: 1px solid #fecaca;
-  border-radius: 8px;
-  font-size: 14px;
-}
-
-.success {
-  padding: 12px;
-  background: #f0fdf4;
-  color: var(--success);
-  border: 1px solid #bbf7d0;
-  border-radius: 8px;
-  font-size: 14px;
-}
-
-.loading {
-  padding: 40px;
-  text-align: center;
-  color: var(--text-light);
-}
-
-.empty-state {
-  padding: 60px 20px;
-  text-align: center;
-  color: var(--text-light);
-  font-size: 15px;
-}
-
-/* Tables */
-.data-table {
-  overflow-x: auto;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-thead {
-  background: var(--light-bg);
-}
-
-th {
-  padding: 12px 16px;
-  text-align: left;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--text-dark);
-  border-bottom: 2px solid var(--border);
-}
-
-td {
-  padding: 16px;
-  border-bottom: 1px solid var(--border);
-  font-size: 14px;
-}
-
-tr:hover {
-  background: #fafbfc;
-}
-
-/* Status Badges */
-.badge {
-  display: inline-block;
-  padding: 4px 12px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: 600;
-  text-transform: uppercase;
-}
-
-.badge-pending {
-  background: #f3f4f6;
-  color: #6b7280;
-}
-
-.badge-submitted {
-  background: #dbeafe;
-  color: #1e40af;
-}
-
-.badge-captured {
-  background: #fef3c7;
-  color: #92400e;
-}
-
-.badge-allocated {
-  background: #fef3c7;
-  color: #b45309;
-}
-
-.badge-completed {
-  background: #dcfce7;
-  color: #166534;
-}
-
-/* Allocate Group */
-.allocate-group {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-}
-
-.account-input {
-  padding: 6px 12px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  font-size: 13px;
-  width: 120px;
-}
-
-.account-input:focus {
-  outline: none;
-  border-color: var(--primary-blue);
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .dashboard-header {
-    padding: 16px 20px;
-    flex-direction: column;
-    gap: 16px;
-    align-items: flex-start;
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
   }
-
-  .tabs {
-    padding: 0 20px;
+  a:hover {
+    color: #747bff;
   }
-
-  .tab-content,
-  .admin-content {
-    padding: 20px;
-  }
-
-  .form-row {
-    grid-template-columns: 1fr;
-  }
-
-  .section-card {
-    padding: 20px;
-  }
-
-  .data-table {
-    font-size: 13px;
-  }
-
-  th, td {
-    padding: 10px 8px;
+  button {
+    background-color: #f9f9f9;
   }
 }
